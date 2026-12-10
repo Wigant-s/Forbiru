@@ -272,7 +272,7 @@ function resize() {
   W = innerWidth; H = innerHeight;
   cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
   ch = Math.max(7, Math.round(Math.min(H / 88, W / 60)));
-  font = `${ch}px Consolas, "Courier New", monospace`;
+  font = `bold ${ch}px Menlo, Monaco, Consolas, "Courier New", monospace`;
   ctx.font = font;
   cw = ctx.measureText('M').width;
   cols = Math.ceil(W / cw); rows = Math.ceil(H / ch);
